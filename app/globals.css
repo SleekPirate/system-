@@ -1,0 +1,130 @@
+@import 'tailwindcss';
+
+@import 'tw-animate-css';
+
+@layer base {
+  :root {
+    /* Primary - Deep Slate (Professional) */
+    --primary: 215 25% 27%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Accent - Emerald (Success & Growth) */
+    --accent: 160 84% 39%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Neutrals - Slate */
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    
+    /* Secondary */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    
+    /* Muted */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    
+    /* Borders */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 262 83% 58%;
+    
+    /* Status Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    /* Chart Colors */
+    --chart-1: 262 83% 58%;
+    --chart-2: 38 92% 50%;
+    --chart-3: 173 58% 39%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    
+    /* Grade Colors */
+    --grade-1: 350 89% 60%;  /* Rose */
+    --grade-2: 24 95% 53%;   /* Orange */
+    --grade-3: 45 93% 47%;   /* Yellow */
+    --grade-4: 142 71% 45%;  /* Green */
+    --grade-5: 173 58% 39%;  /* Teal */
+    --grade-6: 199 89% 48%;  /* Sky */
+    --grade-7: 217 91% 60%;  /* Blue */
+    --grade-8: 262 83% 58%;  /* Purple */
+    --grade-9: 292 84% 61%;  /* Fuchsia */
+    --grade-10: 326 78% 59%; /* Pink */
+    --grade-11: 280 61% 50%; /* Violet */
+    --grade-12: 221 83% 53%; /* Indigo */
+    
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Primary - Purple (adjusted for dark) */
+    --primary: 263 70% 65%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Accent - Amber (adjusted for dark) */
+    --accent: 38 92% 60%;
+    --accent-foreground: 0 0% 0%;
+    
+    /* Neutrals - Slate Dark */
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    --card: 217 33% 17%;
+    --card-foreground: 210 40% 98%;
+    --popover: 217 33% 17%;
+    --popover-foreground: 210 40% 98%;
+    
+    /* Secondary */
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    
+    /* Muted */
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    
+    /* Borders */
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 263 70% 65%;
+    
+    /* Status Colors */
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 60%;
+    --warning-foreground: 0 0% 0%;
+    
+    /* Grade Colors (adjusted for dark) */
+    --grade-1: 350 89% 65%;
+    --grade-2: 24 95% 60%;
+    --grade-3: 45 93% 55%;
+    --grade-4: 142 71% 50%;
+    --grade-5: 173 58% 45%;
+    --grade-6: 199 89% 55%;
+    --grade-7: 217 91% 65%;
+    --grade-8: 262 83% 65%;
+    --grade-9: 292 84% 68%;
+    --grade-10: 326 78% 65%;
+    --grade-11: 280 61% 60%;
+    --grade-12: 221 83% 60%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
